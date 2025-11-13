@@ -13,7 +13,6 @@ Smart Task Summariser is an AI-driven productivity assistant that converts your 
 ✅ Automatically generates 3 practical next steps you can implement today.  
 ✅ Clean, minimal Streamlit UI.  
 ✅ "Add to Task" button to save generated tasks (optional local or cloud storage).  
-✅ JSON-formatted output for developers integrating it into their own pipelines.
 
 ---
 
